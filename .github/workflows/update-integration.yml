@@ -7,9 +7,6 @@ on:
         type: string
         description: Release a specific branch of the core and wagons. Leave empty for intelligent defaults.
         required: false
-  schedule:
-    - cron: 5 3 * * 1-5
-      timezone: 'Europe/Berlin'
 
 jobs:
   release:
